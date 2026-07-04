@@ -1,0 +1,22 @@
+# Virtual environment
+venv/
+.venv/
+Env/
+env/
+
+# Environment variables / Credentials
+.env
+.env.local
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE files
+.vscode/
+.idea/
+
+# Local logs
+control_log.txt
+*.log
