@@ -114,8 +114,8 @@ Fetch directions, nearby places, or live traffic using Google Maps API.
 
 ### Step 1: Clone the Repository
 ```bash
-git clone https://github.com/Ashwani4545/Pablo.git
-cd Pablo
+git clone https://github.com/Ashwani4545/P.A.B.L.O.git
+cd P.A.B.L.O
 ```
 
 ### Step 2: Create a Virtual Environment (Recommended)
@@ -265,7 +265,7 @@ This project is licensed under the **MIT License** — see the [LICENSE](LICENSE
 
 **⭐ If you found this project helpful, please give it a star!**
 
-[![GitHub Stars](https://img.shields.io/github/stars/Ashwani4545/Pablo?style=social)](https://github.com/Ashwani4545/Pablo/stargazers)
-[![GitHub Forks](https://img.shields.io/github/forks/Ashwani4545/Pablo?style=social)](https://github.com/Ashwani4545/Pablo/network/members)
+[![GitHub Stars](https://img.shields.io/github/stars/Ashwani4545/P.A.B.L.O?style=social)](https://github.com/Ashwani4545/P.A.B.L.O/stargazers)
+[![GitHub Forks](https://img.shields.io/github/forks/Ashwani4545/P.A.B.L.O?style=social)](https://github.com/Ashwani4545/P.A.B.L.O/network/members)
 
 </div>
